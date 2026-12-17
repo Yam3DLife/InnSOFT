@@ -1459,3 +1459,55 @@ a {
     object-fit: cover !important;
     display: block !important;
 }
+/* Заметка и кнопки в карточке файла */
+.file-note {
+    margin-top: 10px;
+    padding: 10px 14px;
+    background: rgba(123, 44, 191, 0.12);
+    border-left: 3px solid var(--purple);
+    border-radius: 10px;
+    font-size: 12.5px;
+    color: var(--text);
+    line-height: 1.55;
+}
+
+.file-note a {
+    color: var(--cyan);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.file-note a:hover {
+    color: #fff;
+}
+
+.file-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.file-actions .btn-primary,
+.file-actions .btn-outline {
+    padding: 12px 20px;
+    font-size: 13.5px;
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .file-actions {
+        width: 100%;
+    }
+
+    .file-actions .btn-primary,
+    .file-actions .btn-outline {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .file-note {
+        font-size: 12px;
+        padding: 10px 12px;
+    }
+}
