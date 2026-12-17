@@ -1432,3 +1432,30 @@ a {
         gap: 10px;
     }
 }
+/* ===== ПРИНУДИТЕЛЬНЫЙ ГРАДИЕНТ ДЛЯ ЛОГОТИПА ===== */
+.logo-text h2 span {
+    background: linear-gradient(135deg, #00b4d8, #7b2cbf 60%, #c77dff) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    color: transparent !important;
+    display: inline-block;
+}
+
+.logo-icon {
+    background: linear-gradient(135deg, #00b4d8, #7b2cbf) !important;
+    border-radius: 12px !important;
+    overflow: hidden;
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.logo-icon img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    display: block !important;
+}
