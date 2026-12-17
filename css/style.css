@@ -40,10 +40,8 @@ a {
 /* ===== ШАПКА ===== */
 .main-header {
     background: rgba(18, 18, 31, 0.95);
-    backdrop-filter: blur(12px);
     border-bottom: 1px solid rgba(0, 180, 216, 0.2);
-    position: sticky;
-    top: 0;
+    position: relative;
     z-index: 100;
 }
 
@@ -1401,4 +1399,11 @@ a {
     .modal-icon { font-size: 44px; }
     .modal-title { font-size: 19px; }
     .modal-text { font-size: 14px; }
+}
+
+@media (max-width: 768px) {
+    .main-header .container {
+        padding: 10px 14px;
+        gap: 10px;
+    }
 }
