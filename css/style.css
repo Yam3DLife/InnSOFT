@@ -1511,3 +1511,59 @@ a {
         padding: 10px 12px;
     }
 }
+
+/* ===== СТРАНИЦА 404 ===== */
+.error-page {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 0;
+}
+
+.error-code {
+    font-size: 130px;
+    font-weight: 800;
+    line-height: 1;
+    background: linear-gradient(135deg, var(--cyan), var(--purple));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 10px;
+    text-shadow: 0 10px 40px rgba(123, 44, 191, 0.25);
+}
+
+.error-title {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+.error-text {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 520px;
+    margin: 0 auto 32px;
+}
+
+.error-buttons {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+    .error-code { font-size: 90px; }
+    .error-title { font-size: 24px; }
+    .error-text { font-size: 14.5px; }
+    .error-buttons { flex-direction: column; align-items: center; }
+    .error-buttons .btn-primary,
+    .error-buttons .btn-outline {
+        width: 100%;
+        max-width: 300px;
+        justify-content: center;
+    }
+}
